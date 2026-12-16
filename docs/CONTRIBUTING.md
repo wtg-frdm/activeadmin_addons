@@ -28,11 +28,7 @@ To navigate the application you can run, inside the `/spec/dummy` directory...
 bin/rails s
 ```
 
-And in another tab:
-
-```
-bin/webpack-dev-server
-```
+Webpacker compiles the assets on demand in development, so no separate dev server is needed.
 
 
 > It is a good idea to add to the dummy app any new functionality. See for example the file: `/spec/dummy/app/admin/invoices.rb`
